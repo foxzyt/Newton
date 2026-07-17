@@ -1,5 +1,5 @@
-﻿name: newton
+name: newton
 author: Bernardo Alvim
 version: 1.0.0
-description: Advanced 2D physics engine written entirely in Sapphire.
+description: Advanced 2D physics engine written entirely in Sapphire
 
